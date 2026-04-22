@@ -1,0 +1,19 @@
+# ROS 2 Build Artifacts
+build/
+install/
+log/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# User-specific / Local configurations
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary files
+*.swp
+*~
